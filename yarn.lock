@@ -626,7 +626,7 @@ __metadata:
     "@activeadmin/activeadmin": "npm:^3"
     "@hotwired/stimulus": "npm:^3.2.2"
     "@sentry/browser": "npm:^10.43.0"
-    et_gds_design_system: "https://github.com/hmcts/et_gds_design_system.git#v8.0.5"
+    et_gds_design_system: "https://github.com/hmcts/et_gds_design_system.git#v8.0.6"
     jquery: "npm:^3.6.0"
     sass-embedded: "npm:^1.93.3"
     turbolinks: "npm:^5.2.0"
@@ -799,9 +799,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"et_gds_design_system@https://github.com/hmcts/et_gds_design_system.git#v8.0.5":
+"et_gds_design_system@https://github.com/hmcts/et_gds_design_system.git#v8.0.6":
   version: 8.0.5
-  resolution: "et_gds_design_system@https://github.com/hmcts/et_gds_design_system.git#commit=b95c61bdf16e668e2395fe8cfa18004171b95542"
+  resolution: "et_gds_design_system@https://github.com/hmcts/et_gds_design_system.git#commit=8e40edeb7e4a95a1f75b58e27e0cc023110eaccf"
   dependencies:
     "@rails/ujs": "npm:^6.0.0"
     dropzone: "npm:^6.0.0-beta.2"
@@ -811,7 +811,7 @@ __metadata:
     uuid: "npm:^8.3.2"
   peerDependencies:
     "@hotwired/stimulus": ^3.2.2
-  checksum: 10c0/e23376737ef2d5e2150f856eb381350f285d9c2b6939ce076db482b369fe278f9ca10640d3ebf17b9f6e052e38336f40e269bcae0d32119f3c8fa25bc79f01c2
+  checksum: 10c0/8a04ad52b0a3aa799f3807a8355355d8485d4f57bce9d4ef065795669c5a9a89a97aabb7bcc51e08b3c38325023d73ccbe599e90d51b12af1eb246cb1ba23e33
   languageName: node
   linkType: hard
 
