@@ -45,6 +45,14 @@ class AdditionalRespondentsForm < Form
     validates :acas_early_conciliation_certificate_number,
               presence: { if: -> { has_acas_number? } },
               acas: true
+    before_validation :reset_acas_number!, unless: :has_acas_number?
+
+    private
+
+    def reset_acas_number!
+      self.acas_early_conciliation_certificate_number = nil
+    end
+
   end
 
 end

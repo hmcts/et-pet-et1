@@ -40,7 +40,6 @@ class ClaimDetailsForm < Form
   validates :last_event_date, presence: true, date: true
   validate :validate_date_is_past?
 
-
   def claim_form_details_rtf?
     resource.claim_details_rtf.present?
   end
