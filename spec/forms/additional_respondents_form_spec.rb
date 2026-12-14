@@ -108,6 +108,16 @@ RSpec.describe AdditionalRespondentsForm, type: :form do
       it { expect(additional_respondents_form.secondary_respondents.length).to be 4 }
       it { expect(additional_respondents_form.secondary_respondents).to all(be_an_instance_of(AdditionalRespondentsForm::RespondentForm)) }
     end
+
+    describe '#acas_early_conciliation_certificate_number' do
+      it 'clears before validation if has_acas_number is false' do
+        additional_respondents_form.attributes = attributes
+        additional_respondents_form.secondary_respondents[2].has_acas_number = false
+        additional_respondents_form.validate
+        expect(additional_respondents_form.secondary_respondents[2].acas_early_conciliation_certificate_number).to be_nil
+      end
+    end
+
   end
 
   describe '#has_multiple_respondents=' do

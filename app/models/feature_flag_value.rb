@@ -1,5 +1,5 @@
 class FeatureFlagValue < ApplicationRecord
-  belongs_to :feature_flag, primary_key: 'key', foreign_key: 'flag_key', required: false
+  belongs_to :feature_flag, primary_key: 'key', foreign_key: 'flag_key', optional: true
 
   scope :active, lambda {
     now = Time.current
