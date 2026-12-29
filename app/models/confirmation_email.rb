@@ -1,12 +1,13 @@
 class ConfirmationEmail
   include ActiveModel::Model
 
-  delegate :primary_claimant, :representative, :secondary_claimants, to: :claim
+  delegate :primary_claimant, :representative, :secondary_claimants, :user, to: :claim
   attr_accessor :email_addresses, :additional_email_address
 
   def initialize(claim)
     @claim = claim
     @email_addresses = []
+    @email_addresses << user.email if user&.email.present?
     @email_addresses << primary_claimant.email_address if primary_claimant_ticked?
     return unless representative_ticked?
 
@@ -14,7 +15,7 @@ class ConfirmationEmail
   end
 
   def all_email_addresses
-    [primary_claimant.email_address, representative&.email_address].compact.map { |email| [email] }
+    [primary_claimant.email_address, representative&.email_address, user&.email].compact_blank.map { |email| [email] }
   end
 
   private
